@@ -1,0 +1,11 @@
+import numpy as np
+A = np.array([[2, 4], [6, 8]])
+B = np.array([[1, 2], [3, 4]])
+print("\nAddition:")
+print(A+B)
+print("\nSubtraction:")
+print(A-B)
+print("\nMultiplication:")
+print(A*B)
+print("\nDivision:")
+print(A/B)

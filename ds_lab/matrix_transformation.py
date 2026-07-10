@@ -1,0 +1,12 @@
+import numpy as np
+A = np.array([[1, 2], [3, 4]])
+print("\nOriginal Matrix:")
+print(A)
+print("\nTranspose:")
+print(np.transpose(A))
+print("\nDeterminant:")
+print(np.linalg.det(A))
+print("\nInverse:")
+print(np.linalg.inv(A))
+print("\nReshape(1*4):")
+print(np.reshape(A, (1, 4)))

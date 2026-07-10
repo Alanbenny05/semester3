@@ -1,0 +1,17 @@
+import numpy as np
+A = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+print("\nOriginal Matrix:")
+print(A)
+print("\nRotate 90:")
+print(np.rot90(A))
+print("\nRotate 180:")
+print(np.rot90(A, 2))
+print("\nRotate 270:")
+print(np.rot90(A, 3))
+
+print("\nFlip Left to right:")
+print(np.fliplr(A))
+print("\nFlip top to bottom:")
+print(np.flipud(A))
+print("\nFlip both axes:")
+print(np.fliplr(A))
